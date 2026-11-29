@@ -25,7 +25,7 @@ jobs:
       contents: read
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           # The whole history is needed to find the commit which last touched
           # lazy-lock.json, which is generally not the most recent commit.
